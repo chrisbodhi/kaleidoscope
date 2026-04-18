@@ -1,0 +1,4 @@
+res://scenes/main.tscn
+res://scripts/entry.gd
+res://scenes/space.tscn
+res://scripts/space.gd
